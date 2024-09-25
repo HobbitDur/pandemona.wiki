@@ -111,7 +111,7 @@ Each m00x file has a specific number of entries, which are listed here.
 
 | Ability                            | \# of Entries | mngrp.bin Location        | Offset | Description                                       |
 |------------------------------------|---------------|---------------------------|--------|---------------------------------------------------|
-| [[Med LV Up\|Refinement#med-lv-up) | 12 Entries    | (mngrp.bin loc: 0x220800) | 0x0    | Level up low level recovery items to higher items |
+| [[Med LV Up\|Refinement#med-lv-up]] | 12 Entries    | (mngrp.bin loc: 0x220800) | 0x0    | Level up low level recovery items to higher items |
 
 ### Entry
 
@@ -134,7 +134,7 @@ Each m00x file has a specific number of entries, which are listed here.
 
 | Ability                          | \# of Entries | mngrp.bin Location        | Offset | Description   |
 |----------------------------------|---------------|---------------------------|--------|---------------|
-| [[Card Mod\|Refinement#card-mod) | 110 Entries   | (mngrp.bin loc: 0x221000) | 0x0    | Card to Items |
+| [[Card Mod\|Refinement#card-mod]] | 110 Entries   | (mngrp.bin loc: 0x221000) | 0x0    | Card to Items |
 
 ### Entry
 
