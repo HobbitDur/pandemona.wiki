@@ -1,12 +1,17 @@
-
 # General
+
 m00x files manages the refine abilities of gforce that transform object/card into whatever.
 The bin files contains the offset to string and all useful values.
-The msg files contains only text that is shown to the user when refining. The text is not link to the items, so you could transform one card to a potion, the text could be "Let's have fun on my switch tonight".
+The msg files contains only text that is shown to the user when refining. The text is not link to the items, so you
+could transform one card to a potion, the text could be "Let's have fun on my switch tonight".
+
+It is important to note that the original files  (m00x.bin and m00x.msg) are actually not used by the game,
+but only the one contains in the [mngrp.bin](https://github.com/HobbitDur/ShumiTranslator/wiki/Mngrp_bin) file.
 
 # BIN
 
 There is 4 bin files:
+
 * m001.bin
 * m002.bin
 * m003.bin
@@ -21,29 +26,29 @@ Each m00x file has a specific number of entries, which are listed here.
 
 8 abilities
 
-| Ability                                                                        | \# of Entries | mngrp.bin Location        | Offset | Description                |
-|--------------------------------------------------------------------------------|---------------|---------------------------|--------|----------------------------|
-| [T Mag-RF](https://guides.gamercorner.net/ffviii/abilities/t-mag-rf)           | 7 entries     | (mngrp.bin loc: 0x21F000) | 0x0    | Item to Thunder/Wind Magic |
-| [I Mag-RF](https://guides.gamercorner.net/ffviii/abilities/i-mag-rf)           | 7 entries     | (mngrp.bin loc: 0x21F038) | 0x38   | Item to Ice/Water Magic    |
-| [F Mag-RF](https://guides.gamercorner.net/ffviii/abilities/f-mag-rf)           | 10 entries    | (mngrp.bin loc: 0x21F070) | 0x70   | Item to Fire/Flare Magic   |
-| [L Mag-RF](https://guides.gamercorner.net/ffviii/abilities/L-mag-rf)           | 21 entries    | (mngrp.bin loc: 0x21F0C0) | 0xC0   | Item to Life Magic         |
-| [Time Mag-RF](https://guides.gamercorner.net/ffviii/abilities/time-mag-rf)     | 14 entries    | (mngrp.bin loc: 0x21F168) | 0x168  | Item to Time Magic         |
-| [ST Mag-RF](https://guides.gamercorner.net/ffviii/abilities/st-mag-rf)         | 17 entries    | (mngrp.bin loc: 0x21F1D8) | 0x1D8  | Item to Status Magic       |
-| [Supt Mag-RF](https://guides.gamercorner.net/ffviii/abilities/supt-mag-rf)     | 20 entries    | (mngrp.bin loc: 0x21F260) | 0x260  | Items to Support Magic     |
-| [Forbid Mag-RF](https://guides.gamercorner.net/ffviii/abilities/forbid-mag-rf) | 6 entries     | (mngrp.bin loc: 0x21F300) | 0x300  | Items to Forbidden Magic   |
+| Ability                                      | \# of Entries | mngrp.bin Location        | Offset | Description                |
+|----------------------------------------------|---------------|---------------------------|--------|----------------------------|
+| [T Mag-RF](refinement.md#t-mag-rf)           | 7 entries     | (mngrp.bin loc: 0x21F000) | 0x0    | Item to Thunder/Wind Magic |
+| [I Mag-RF](refinement.md#i-mag-rf)           | 7 entries     | (mngrp.bin loc: 0x21F038) | 0x38   | Item to Ice/Water Magic    |
+| [F Mag-RF](refinement.md#f-mag-rf)           | 10 entries    | (mngrp.bin loc: 0x21F070) | 0x70   | Item to Fire/Flare Magic   |
+| [L Mag-RF](refinement.md#L-mag-rf)           | 21 entries    | (mngrp.bin loc: 0x21F0C0) | 0xC0   | Item to Life Magic         |
+| [Time Mag-RF](refinement.md#time-mag-rf)     | 14 entries    | (mngrp.bin loc: 0x21F168) | 0x168  | Item to Time Magic         |
+| [ST Mag-RF](refinement.md#st-mag-rf)         | 17 entries    | (mngrp.bin loc: 0x21F1D8) | 0x1D8  | Item to Status Magic       |
+| [Supt Mag-RF](refinement.md#supt-mag-rf)     | 20 entries    | (mngrp.bin loc: 0x21F260) | 0x260  | Items to Support Magic     |
+| [Forbid Mag-RF](refinement.md#forbid-mag-rf) | 6 entries     | (mngrp.bin loc: 0x21F300) | 0x300  | Items to Forbidden Magic   |
 
 ### Entry
 
 8 bytes
 
-| Type   | Size | Value                                                                                  | Description                              |
-|--------|------|----------------------------------------------------------------------------------------|------------------------------------------|
-| UInt16 | 2    | Offset     | Offset to the string
-| Byte   | 1    | Received                                                                               | Amount received                          |
-| UInt16 | 2    | UNK                                                                                    | {0x0001}                                 |
-| Byte   | 1    | [Input\_Item\_ID](http://forums.qhimm.com/index.php?topic=17034.msg242332#msg242332)   | Input: Item id value **0x00**-**0xC6**   |
-| Byte   | 1    | Required                                                                               | Amount needed                            |
-| Byte   | 1    | [Output\_Spell\_ID](http://forums.qhimm.com/index.php?topic=11137.msg166280#msg166280) | Output: Spell id value **0x01**-**0x38** |
+| Type   | Size | Value                                                                          | Description                              |
+|--------|------|--------------------------------------------------------------------------------|------------------------------------------|
+| UInt16 | 2    | Offset                                                                         | Offset to the string                     
+| Byte   | 1    | Received                                                                       | Amount received                          |
+| UInt16 | 2    | UNK                                                                            | {0x0001}                                 |
+| Byte   | 1    | [Input\_Item\_ID](https://github.com/HobbitDur/FF8GameData/wiki#item-list)     | Input: Item id value **0x00**-**0xC6**   |
+| Byte   | 1    | Required                                                                       | Amount needed                            |
+| Byte   | 1    | [Output\_Spell\_ID](https://github.com/HobbitDur/FF8GameData/wiki#magic-items) | Output: Spell id value **0x01**-**0x38** |
 
 ## m001.bin
 
@@ -51,28 +56,28 @@ Each m00x file has a specific number of entries, which are listed here.
 
 7 abilities
 
-| Ability                                                                          | \# of Entries | mngrp.bin Location        | Offset | Description                       |
-|----------------------------------------------------------------------------------|---------------|---------------------------|--------|-----------------------------------|
-| [Recov Med-RF](https://guides.gamercorner.net/ffviii/abilities/recov-med-rf)     | 9 Entries     | (mngrp.bin loc: 0x21F800) | 0x0    | Item to Recovery Items            |
-| [ST Med-RF](https://guides.gamercorner.net/ffviii/abilities/st-med-rf)           | 12 Entries    | (mngrp.bin loc: 0x21F848) | 0x48   | Item to Status Removal Items      |
-| [Ammo-RF](https://guides.gamercorner.net/ffviii/abilities/ammo-rf)               | 16 Entries    | (mngrp.bin loc: 0x21F8A8) | 0xA8   | Item to Ammo Item                 |
-| [Forbid Med-RF](https://guides.gamercorner.net/ffviii/abilities/forbid-med-rf)   | 20 Entries    | (mngrp.bin loc: 0x21F928) | 0x128  | Item to Forbidden Medicine        |
-| [GFRecov Med-RF](https://guides.gamercorner.net/ffviii/abilities/gfrecov-med-rf) | 12 Entries    | (mngrp.bin loc: 0x21F9C8) | 0x1C8  | Item to GF Recovery Items         |
-| [GFAbl Med-RF](https://guides.gamercorner.net/ffviii/abilities/gfabl-med-rf)     | 42 Entries    | (mngrp.bin loc: 0x21FA28) | 0x228  | Item to GF Ability Medicine Items |
-| Tool-RF                                                                          | 32 Entries    | (mngrp.bin loc: 0x21FB78) | 0x378  | Item to Tool Items                |
+| Ability                                        | \# of Entries | mngrp.bin Location        | Offset | Description                       |
+|------------------------------------------------|---------------|---------------------------|--------|-----------------------------------|
+| [Recov Med-RF](refinement.md#recov-med-rf)     | 9 Entries     | (mngrp.bin loc: 0x21F800) | 0x0    | Item to Recovery Items            |
+| [ST Med-RF](refinement.md#st-med-rf)           | 12 Entries    | (mngrp.bin loc: 0x21F848) | 0x48   | Item to Status Removal Items      |
+| [Ammo-RF](refinement.md#ammo-rf)               | 16 Entries    | (mngrp.bin loc: 0x21F8A8) | 0xA8   | Item to Ammo Item                 |
+| [Forbid Med-RF](refinement.md#forbid-med-rf)   | 20 Entries    | (mngrp.bin loc: 0x21F928) | 0x128  | Item to Forbidden Medicine        |
+| [GFRecov Med-RF](refinement.md#gfrecov-med-rf) | 12 Entries    | (mngrp.bin loc: 0x21F9C8) | 0x1C8  | Item to GF Recovery Items         |
+| [GFAbl Med-RF](refinement.md#gfabl-med-rf)     | 42 Entries    | (mngrp.bin loc: 0x21FA28) | 0x228  | Item to GF Ability Medicine Items |
+| Tool-RF                                        | 32 Entries    | (mngrp.bin loc: 0x21FB78) | 0x378  | Item to Tool Items                |
 
 ### Entry
 
 8 bytes
 
-| Type   | Size | Value                                                                                 | Description                             |
-|--------|------|---------------------------------------------------------------------------------------|-----------------------------------------|
-| UInt16 | 2    | [Offset](#msg)             |
-| Byte   | 1    | Received                                                                              | Amount received                         |
-| UInt16 | 2    | UNK                                                                                   | {0x0001}                                |
-| Byte   | 1    | [Input\_Item\_ID](http://forums.qhimm.com/index.php?topic=17034.msg242332#msg242332)  | Input: Item id value **0x00**-**0xC6**  |
-| Byte   | 1    | Required                                                                              | Amount needed                           |
-| Byte   | 1    | [Output\_Item\_ID](http://forums.qhimm.com/index.php?topic=17034.msg242332#msg242332) | Output: Item id value **0x00**-**0xC6** |
+| Type   | Size | Value                                                                       | Description                             |
+|--------|------|-----------------------------------------------------------------------------|-----------------------------------------|
+| UInt16 | 2    | Offset                                                                      | Offset to the string                    
+| Byte   | 1    | Received                                                                    | Amount received                         |
+| UInt16 | 2    | UNK                                                                         | {0x0001}                                |
+| Byte   | 1    | [Input\_Item\_ID](https://github.com/HobbitDur/FF8GameData/wiki#item-list)  | Input: Item id value **0x00**-**0xC6**  |
+| Byte   | 1    | Required                                                                    | Amount needed                           |
+| Byte   | 1    | [Output\_Item\_ID](https://github.com/HobbitDur/FF8GameData/wiki#item-list) | Output: Item id value **0x00**-**0xC6** |
 
 ## m002.bin
 
@@ -80,23 +85,23 @@ Each m00x file has a specific number of entries, which are listed here.
 
 2 abilities
 
-| Ability                                                                    | \# of Entries | mngrp.bin Location         | Offset | Description                                |
-|----------------------------------------------------------------------------|---------------|----------------------------|--------|--------------------------------------------|
-| [Mid-Mag-RF](https://guides.gamercorner.net/ffviii/abilities/mid-mag-rf)   | 4 entries     | (mngrp.bin loc: 0x2200000) | 0x0    | Upgrade Magic from low level to mid level  |
-| [High-Mag-RF](https://guides.gamercorner.net/ffviii/abilities/high-mag-rf) | 6 entries     | (mngrp.bin loc: 0x2200020) | 0x20   | Upgrade Magic from mid level to high level |
+| Ability                                  | \# of Entries | mngrp.bin Location         | Offset | Description                                |
+|------------------------------------------|---------------|----------------------------|--------|--------------------------------------------|
+| [Mid-Mag-RF](refinement.md#mid-mag-rf)   | 4 entries     | (mngrp.bin loc: 0x2200000) | 0x0    | Upgrade Magic from low level to mid level  |
+| [High-Mag-RF](refinement.md#high-mag-rf) | 6 entries     | (mngrp.bin loc: 0x2200020) | 0x20   | Upgrade Magic from mid level to high level |
 
 ### Entry
 
 8 bytes
 
-| Type   | Size | Value                                                                                  | Description                              |
-|--------|------|----------------------------------------------------------------------------------------|------------------------------------------|
-| UInt16 | 2    | [Offset](#msg)              |
-| Byte   | 1    | Received                                                                               | Amount received                          |
-| UInt16 | 2    | UNK                                                                                    | {0x0001}                                 |
-| Byte   | 1    | [Input\_Spell\_ID](http://forums.qhimm.com/index.php?topic=11137.msg166280#msg166280)  | Input: Spell id value **0x01**-**0x38**  |
-| Byte   | 1    | Required                                                                               | Amount needed                            |
-| Byte   | 1    | [Output\_Spell\_ID](http://forums.qhimm.com/index.php?topic=11137.msg166280#msg166280) | Output: Spell id value **0x01**-**0x38** |
+| Type   | Size | Value                                                                          | Description                              |
+|--------|------|--------------------------------------------------------------------------------|------------------------------------------|
+| UInt16 | 2    | Offset                                                                         | Offset to the string                     
+| Byte   | 1    | Received                                                                       | Amount received                          |
+| UInt16 | 2    | UNK                                                                            | {0x0001}                                 |
+| Byte   | 1    | [Input\_Spell\_ID](https://github.com/HobbitDur/FF8GameData/wiki#magic-items)  | Input: Spell id value **0x01**-**0x38**  |
+| Byte   | 1    | Required                                                                       | Amount needed                            |
+| Byte   | 1    | [Output\_Spell\_ID](https://github.com/HobbitDur/FF8GameData/wiki#magic-items) | Output: Spell id value **0x01**-**0x38** |
 
 ## m003.bin
 
@@ -104,22 +109,22 @@ Each m00x file has a specific number of entries, which are listed here.
 
 1 abilities
 
-| Ability                                                                | \# of Entries | mngrp.bin Location        | Offset | Description                                       |
-|------------------------------------------------------------------------|---------------|---------------------------|--------|---------------------------------------------------|
-| [Med LV Up](https://guides.gamercorner.net/ffviii/abilities/med-lv-up) | 12 Entries    | (mngrp.bin loc: 0x220800) | 0x0    | Level up low level recovery items to higher items |
+| Ability                              | \# of Entries | mngrp.bin Location        | Offset | Description                                       |
+|--------------------------------------|---------------|---------------------------|--------|---------------------------------------------------|
+| [Med LV Up](refinement.md#med-lv-up) | 12 Entries    | (mngrp.bin loc: 0x220800) | 0x0    | Level up low level recovery items to higher items |
 
 ### Entry
 
 8 bytes
 
-| Type   | Size | Value                                                                                 | Description                             |
-|--------|------|---------------------------------------------------------------------------------------|-----------------------------------------|
-| UInt16 | 2    | [Offset](#m003.msg)             |
-| Byte   | 1    | Received                                                                              | Amount received                         |
-| UInt16 | 2    | UNK                                                                                   | {0x0001}                                |
-| Byte   | 1    | [Input\_Item\_ID](http://forums.qhimm.com/index.php?topic=17034.msg242332#msg242332)  | Input: Item id value **0x00**-**0xC6**  |
-| Byte   | 1    | Required                                                                              | Amount needed                           |
-| Byte   | 1    | [Output\_Item\_ID](http://forums.qhimm.com/index.php?topic=17034.msg242332#msg242332) | Output: Item id value **0x00**-**0xC6** |
+| Type   | Size | Value                                                                       | Description                             |
+|--------|------|-----------------------------------------------------------------------------|-----------------------------------------|
+| UInt16 | 2    | Offset                                                                      | Offset to the string                    
+| Byte   | 1    | Received                                                                    | Amount received                         |
+| UInt16 | 2    | UNK                                                                         | {0x0001}                                |
+| Byte   | 1    | [Input\_Item\_ID](https://github.com/HobbitDur/FF8GameData/wiki#item-list)  | Input: Item id value **0x00**-**0xC6**  |
+| Byte   | 1    | Required                                                                    | Amount needed                           |
+| Byte   | 1    | [Output\_Item\_ID](https://github.com/HobbitDur/FF8GameData/wiki#item-list) | Output: Item id value **0x00**-**0xC6** |
 
 ## m004.bin
 
@@ -127,23 +132,24 @@ Each m00x file has a specific number of entries, which are listed here.
 
 1 abilities
 
-| Ability                                                              | \# of Entries | mngrp.bin Location        | Offset | Description   |
-|----------------------------------------------------------------------|---------------|---------------------------|--------|---------------|
-| [Card Mod](https://guides.gamercorner.net/ffviii/abilities/card-mod) | 110 Entries   | (mngrp.bin loc: 0x221000) | 0x0    | Card to Items |
+| Ability                            | \# of Entries | mngrp.bin Location        | Offset | Description   |
+|------------------------------------|---------------|---------------------------|--------|---------------|
+| [Card Mod](refinement.md#card-mod) | 110 Entries   | (mngrp.bin loc: 0x221000) | 0x0    | Card to Items |
 
 ### Entry
 
 8 bytes
 
-| Type   | Size | Value                                                                         | Description                     |
-|--------|------|-------------------------------------------------------------------------------|---------------------------------|
-| UInt16 | 2    | [Offset](#m004.msg)     |
-| Byte   | 1    | Received                                                                      | Amount received                 |
-| UInt16 | 2    | UNK                                                                           | {0x0001}                        |
-| Byte   | 1    | Card\_ID                                                                      | Card id value **0x00**-**0x6D** |
-| Byte   | 1    | Required                                                                      | Amount needed                   |
-| Byte   | 1    | [Item\_ID](http://forums.qhimm.com/index.php?topic=17034.msg242332#msg242332) | Item id value **0x00**-**0xC6** |
+| Type   | Size | Value                                                               | Description                     |
+|--------|------|---------------------------------------------------------------------|---------------------------------|
+| UInt16 | 2    | Offset                                                              | Offset to the string            
+| Byte   | 1    | Received                                                            | Amount received                 |
+| UInt16 | 2    | UNK                                                                 | {0x0001}                        |
+| Byte   | 1    | Card\_ID                                                            | Card id value **0x00**-**0x6D** |
+| Byte   | 1    | Required                                                            | Amount needed                   |
+| Byte   | 1    | [Item\_ID](https://github.com/HobbitDur/FF8GameData/wiki#item-list) | Item id value **0x00**-**0xC6** |
 
 # MSG
 
-Text offsets are in [bin](#BIN) files, and are classic [FF8 String](https://github.com/HobbitDur/ShumiTranslator/wiki/FF8_string)
+Text offsets are in [bin](#BIN) files, and are
+classic [FF8 String](https://github.com/HobbitDur/ShumiTranslator/wiki/FF8_string)
