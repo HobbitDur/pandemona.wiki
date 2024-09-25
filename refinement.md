@@ -106,28 +106,6 @@ Here you will find the default values for the refinement:
 | ST Mag-RF | 1×           | Curse Spike       | 10×         | Pain     |
 | ST Mag-RF | 1×           | Mystery Fluid     | 10×         | Meltdown |
 
-# ST Mag-RF
-
-| Ability   | Qty (Source) | Source            | Qty (Yield) | Yield    |
-|-----------|--------------|-------------------|-------------|----------|
-| ST Mag-RF | 1×           | M-Stone Piece     | 5×          | Silence  |
-| ST Mag-RF | 1×           | Magic Stone       | 5×          | Berserk  |
-| ST Mag-RF | 1×           | Wizard Stone      | 5×          | Bio      |
-| ST Mag-RF | 1×           | Eye Drops         | 1×          | Blind    |
-| ST Mag-RF | 1×           | Ochu Tentacle     | 30×         | Blind    |
-| ST Mag-RF | 1×           | Betrayal Sword    | 20×         | Confuse  |
-| ST Mag-RF | 1×           | Sleep Powder      | 20×         | Sleep    |
-| ST Mag-RF | 1×           | Cockatrice Pinion | 20×         | Break    |
-| ST Mag-RF | 1×           | Soft              | 3×          | Break    |
-| ST Mag-RF | 1×           | Steel Pipe        | 20×         | Berserk  |
-| ST Mag-RF | 1×           | Silence Powder    | 20×         | Silence  |
-| ST Mag-RF | 1×           | Echo Screen       | 2×          | Silence  |
-| ST Mag-RF | 1×           | Venom Fang        | 20×         | Bio      |
-| ST Mag-RF | 1×           | Antidote          | 1×          | Bio      |
-| ST Mag-RF | 1×           | Malboro Tentacle  | 40×         | Bio      |
-| ST Mag-RF | 1×           | Curse Spike       | 10×         | Pain     |
-| ST Mag-RF | 1×           | Mystery Fluid     | 10×         | Meltdown |
-
 # Supt Mag-RF
 
 | Ability     | Qty (Source) | Source        | Qty (Yield) | Yield   |
