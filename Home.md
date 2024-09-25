@@ -2,7 +2,7 @@
 # General
 m00x files manages the refine abilities of gforce that transform object/card into whatever.
 The bin files contains the offset to string and all useful values.
-The msg files contains only text that is shown to the user when refining. The text is not link to the iutems, so you could transform one card to a potion, the text could be "Let's have fun on my switch tonight".
+The msg files contains only text that is shown to the user when refining. The text is not link to the items, so you could transform one card to a potion, the text could be "Let's have fun on my switch tonight".
 
 # BIN
 
@@ -38,7 +38,7 @@ Each m00x file has a specific number of entries, which are listed here.
 
 | Type   | Size | Value                                                                                  | Description                              |
 |--------|------|----------------------------------------------------------------------------------------|------------------------------------------|
-| UInt16 | 2    | [Offset](#msg)              |
+| UInt16 | 2    | Offset     | Offset to the string
 | Byte   | 1    | Received                                                                               | Amount received                          |
 | UInt16 | 2    | UNK                                                                                    | {0x0001}                                 |
 | Byte   | 1    | [Input\_Item\_ID](http://forums.qhimm.com/index.php?topic=17034.msg242332#msg242332)   | Input: Item id value **0x00**-**0xC6**   |
