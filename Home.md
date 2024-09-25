@@ -64,7 +64,7 @@ Each m00x file has a specific number of entries, which are listed here.
 | [Forbid Med-RF](refinement.md#forbid-med-rf)   | 20 Entries    | (mngrp.bin loc: 0x21F928) | 0x128  | Item to Forbidden Medicine        |
 | [GFRecov Med-RF](refinement.md#gfrecov-med-rf) | 12 Entries    | (mngrp.bin loc: 0x21F9C8) | 0x1C8  | Item to GF Recovery Items         |
 | [GFAbl Med-RF](refinement.md#gfabl-med-rf)     | 42 Entries    | (mngrp.bin loc: 0x21FA28) | 0x228  | Item to GF Ability Medicine Items |
-| Tool-RF                                        | 32 Entries    | (mngrp.bin loc: 0x21FB78) | 0x378  | Item to Tool Items                |
+| [Tool-RF](refinement.md#tool-rf)               | 32 Entries    | (mngrp.bin loc: 0x21FB78) | 0x378  | Item to Tool Items                |
 
 ### Entry
 
