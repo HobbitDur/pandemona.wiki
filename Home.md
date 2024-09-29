@@ -1,12 +1,16 @@
 # General
 
 m00x files manages the refine abilities of gforce that transform object/card into whatever.
+
 The bin files contains the offset to string and all useful values.
+
 The msg files contains only text that is shown to the user when refining. The text is not link to the items, so you
 could transform one card to a potion, the text could be "Let's have fun on my switch tonight".
 
 It is important to note that the original files  (m00x.bin and m00x.msg) are actually not used by the game,
 but only the one contains in the [mngrp.bin](https://github.com/HobbitDur/ShumiTranslator/wiki/Mngrp_bin) file.
+
+The [mngrphd.bin](https://github.com/HobbitDur/ShumiTranslator/wiki/Mngrphd_bin) contains offset for mngrp and is different for every language.
 
 # BIN
 
